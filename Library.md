@@ -18,7 +18,7 @@ Compare two sheets side-by-side:
 - The other is your **performance**
 - DrumBuddy shows visual differences and a percentage score of accuracy
 
-![Comparing Sheets Screenshot](images/comparingscreenshot.png)
+<img width="100%" alt="Compare Screenshot" src="https://github.com/user-attachments/assets/8db8f451-fbbe-4b81-a78f-61ecbdcc2edd" />
 
 ---
 
