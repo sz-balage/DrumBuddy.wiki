@@ -1,5 +1,3 @@
----
-
 <p align="center">
   <small>
     🥁 <b>DrumBuddy Wiki</b> — maintained by <a href="https://github.com/sz-balage">Szabó Balázs</a><br>
