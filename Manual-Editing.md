@@ -10,5 +10,5 @@ The **Manual View** lets you create or edit sheets by hand. It is perfect for **
 3. Notes are arranged in a fixed rhythmic grid (currently 4/4, 16th notes max).
 4. Save your sheet when done
 
-![Manual View Screenshot](images/manual.screenshot)
+![Manual View Screenshot](images/manualscreenshot.png)
 
