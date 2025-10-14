@@ -12,6 +12,6 @@ You can edit a saved sheet in two ways: **Recording** or **Manually**.
 ---
 
 ## ✍️ Edit Manually
-- Opens your sheet in the [Manual Editor](Manual editing).
+- Opens your sheet in the [Manual Editor](Manualediting).
 - Adjust or add notes with precision.
 - Save your updates when finished.
