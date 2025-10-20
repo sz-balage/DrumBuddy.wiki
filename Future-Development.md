@@ -1,4 +1,3 @@
 - Expanded drumming functionality (configurable time signatures, and allowing other note divisions)
-- Expanded sheet notation formats (MusicXML, MIDI export)
 - Cloud sync, and user management
 - Enhanced analytics
