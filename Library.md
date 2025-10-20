@@ -22,7 +22,11 @@ Compare two sheets side-by-side:
 
 ---
 
-## 🧾 Exporting to PDF
-View a sheet in read-only mode and export it as a **PDF (beta feature)**.  
-The exported PDF preserves layout and note placement.
+## 🧾 Exporting
+You can export your sheets to many formats using DrumBuddy, either singular files, or in a batch.
+The following formats are supported currently:
+- Sheet file (own .dbsheet json format)
+- MIDI file
+- MusicXML file
+- PDF (in beta)
 
