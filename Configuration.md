@@ -5,7 +5,7 @@
 
 The **Configuration View** is the recommended first stop after installation.  
 It lets you define how DrumBuddy interprets input — either from a MIDI drum kit or your computer keyboard. 
-To set it, simply navigate to the settings tab, where you can change metronome volume, toggle keyboard/MIDI input type, and in case of the latter, you can re trigger the choosing process of your MIDI device.
+To set it, simply navigate to the settings tab, where you can change metronome volume, set light/dark theme, toggle keyboard/MIDI input type, and in case of the latter, you can re trigger the choosing process of your MIDI device.
 
 ---
 ## 🥁 MIDI Mapping
@@ -27,4 +27,5 @@ The following keys are accepted:
 Q, W, E, R
 A, S, D, F
 Y, X, C 
+
 
