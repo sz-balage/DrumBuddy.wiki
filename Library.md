@@ -6,19 +6,22 @@ The **Library View** is where you manage all your saved sheets.
 
 ## 🗂️ Features
 - View all sheets in one place
-- Import new sheets from file
+- Export and import to/from file(s)
 - Rename, duplicate, or delete existing sheets
+- Sync sheets with the server using the corresponding button for each sheet
 - Open sheets in editor (manual or recording mode)
+<img  width="100%" alt="Library View Screenshot" src="https://github.com/user-attachments/assets/1edb2752-f0f5-4272-a4ab-1af33a7d049e" />
+
 
 ---
 
 ## 🔍 Comparing Sheets
-Compare two sheets side-by-side:
-- One is the **base sheet** (reference rhythm)
+Compare two sheets side-by-side by pressing the Compare button on a sheet:
+- The selected list item is the **base sheet** (reference rhythm)
 - The other is your **performance**
 - DrumBuddy shows visual differences and a percentage score of accuracy
 
-<img width="100%" alt="Compare Screenshot" src="https://github.com/user-attachments/assets/8db8f451-fbbe-4b81-a78f-61ecbdcc2edd" />
+<img width="100%" alt="Compare Screenshot" src="https://github.com/user-attachments/assets/fe9b3e80-0413-4ef7-b8b7-cbf94f775fcf" />
 
 ---
 
