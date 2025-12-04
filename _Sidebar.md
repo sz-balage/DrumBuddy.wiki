@@ -3,6 +3,7 @@
 - [🏠 Home](Home)
 - [⚙️ Installation](Installation)
 - [🎛️ Configuration](Configuration)
+- [🎛️ Configuration](Configuration)
 - [🎧 Recording](Recording)
 - [✍️ Manual Editing](Manual-Editing)
 - [📚 Library](Library)
