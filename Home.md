@@ -8,7 +8,8 @@ It provides real-time feedback by comparing your drumming performance with refer
 ---
 
 ## ✨ Key Features
-- Record and visualize your drumming performance  
+- Record and visualize your drumming performance 
+- Sync your sheets and configurations to the cloud 
 - Compare performances with reference sheets  
 - Get real-time feedback and accuracy percentage  
 - Manage and organize sheets in a personal library  
@@ -27,6 +28,7 @@ It provides real-time feedback by comparing your drumming performance with refer
 
 ## 📖 Documentation
 - [Installation](Installation)
+- [Authentication](Authentication)
 - [Configuration](Configuration)
 - [Recording](Recording)
 - [Manual Editing](Manual-Editing)
