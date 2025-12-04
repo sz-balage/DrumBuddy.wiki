@@ -13,7 +13,7 @@ It displays a moving pointer to indicate your position within the rhythmic grid.
 5. Your hits are captured as notes, organized by timing precision (16th note minimum).
 6. After each rhythmic group, DrumBuddy updates the sheet with the new notes.
 
-<img src="https://github.com/user-attachments/assets/a8c6895c-1219-480d-b36c-dd09918b71cd" alt="Recording Screenshot" width="100%">
+<img src="https://github.com/user-attachments/assets/8f50d874-913f-40bf-918a-c2cd5b341925" alt="Recording Screenshot" width="100%">
 
 
 ---
@@ -22,7 +22,7 @@ It displays a moving pointer to indicate your position within the rhythmic grid.
 If you enable the **overlay sheet**, DrumBuddy shows your target rhythm while you play.  
 After each bar, it instantly evaluates your performance and highlights any timing mistakes.
 
-<img src="https://github.com/user-attachments/assets/3578d110-ee26-4057-ad4a-2442e7314b53" alt="Overlay Screenshot" width="100%"/>
+<img src="https://github.com/user-attachments/assets/e11e9969-98df-431d-8543-f5ad47baa88f" alt="Overlay Screenshot" width="100%"/>
 
 ---
 
