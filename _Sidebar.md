@@ -2,7 +2,7 @@
 
 - [🏠 Home](Home)
 - [⚙️ Installation](Installation)
-- [🎛️ Configuration](Configuration)
+- [🔐 Authentication](Authentication)
 - [🎛️ Configuration](Configuration)
 - [🎧 Recording](Recording)
 - [✍️ Manual Editing](Manual-Editing)
